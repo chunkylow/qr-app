@@ -11,5 +11,5 @@ export function buildQR(transactions) {
         t.customerReference,
       ].join("|");
     })
-    .join("||");
+    .join("\\");
 }
